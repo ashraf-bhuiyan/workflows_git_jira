@@ -1,0 +1,5 @@
+Priority,Issue Number,Title,Labels,Created Date,Closed Date,PR Link,Short Description
+Critical,#1234,Example Critical Bug,"bug,critical,multi-gpu",2024-09-01,2024-09-05,https://github.com/vllm-project/vllm/pull/1235,"Example description of a critical bug fix. This would describe the issue and the solution in 1-2 sentences."
+High,#1245,Example High Priority Bug,"bug,model-compatibility",2024-09-10,2024-09-18,https://github.com/vllm-project/vllm/pull/1246,"Example description of a high priority bug fix."
+Medium,#1256,Example Medium Priority Bug,"bug,performance",2024-09-15,2024-09-22,https://github.com/vllm-project/vllm/pull/1257,"Example description of a medium priority bug fix."
+Low,#1267,Example Low Priority Bug,"bug,documentation",2024-09-20,2024-09-25,https://github.com/vllm-project/vllm/pull/1268,"Example description of a low priority bug fix."
